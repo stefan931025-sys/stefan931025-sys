@@ -44,8 +44,26 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ---
 
-## 📂 Master Portfolio Index
+## ⚡ 4. Quantitative & Trading System Assets
 
-For direct access to model codebases, research decks, and financial model workbooks, see the full master directory:
+* **GARCH(1,1) + LSTM FX Implied Volatility Model**
+  * **Asset Class / Field:** Foreign Exchange / Volatility Modeling & Forecasting
+  * **Core Objective:** Capture ARCH time-varying volatility dynamics alongside deep learning LSTM architectures for short-term implied volatility forecasting.
+  * **Key Deliverables:** `GARCH_LSTM_Volatility_Forecaster.py`, Monte Carlo simulation notebooks, and backtest results.
 
-👉 <a href="https://raw.githubusercontent.com/stefan931025-sys/stefan931025-sys/main/DRIVE_PORTFOLIO_INDEX.md"><b>View Full Master Portfolio Index (DRIVE_PORTFOLIO_INDEX.md)</b></a>
+---
+
+## 📊 5. Discretionary Macro & Fundamental Equity Pitch Assets
+
+* **Nasdaq Stock Pitch & Investment Committee Presentation**
+  * **Asset Class / Field:** Equity Capital Markets / Buy-Side Hedge Fund Research
+  * **Core Objective:** Conclusion-oriented investment pitch deck evaluating valuation sensitivities, competitive moats, and financial projections.
+  * **Key Deliverables:** Presentation Slide Deck, Dynamic 3-Statement Financial Model Workbooks, and Executive Summary Sheet.
+
+---
+
+## 📂 Direct Cloud Storage Directory (Google Drive)
+
+To review raw Excel workbooks, PDF decks, and full financial research files directly:
+
+👉 **[Open Master Google Drive Portfolio Folder](https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq/drive/folders/1_9u1Uj3R06-NlyX2eOqO9dMhU8O8-X9O)**
