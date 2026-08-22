@@ -62,4 +62,4 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 To review raw Excel workbooks, PDF decks, and full financial research files directly:
 
-👉 **[Open Master Google Drive Portfolio Folder](https://drive.google.com/drive/folders/1_9u1Uj3R06-NlyX2eOqO9dMhU8O8-X9O)**
+👉 **[Open Master Google Drive Portfolio Folder](https://www.google.com/url?q=https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq)**
