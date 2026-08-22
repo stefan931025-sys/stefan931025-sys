@@ -10,7 +10,8 @@ HEADERS = {
     "Accept": "application/vnd.github.v3+json"
 } if TOKEN else {}
 
-PORTFOLIO_DRIVE_URL = "https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq"
+# Redirect handler URL to force web browser navigation on mobile devices
+PORTFOLIO_DRIVE_URL = "https://www.google.com/url?q=https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq"
 
 def get_template(repo_name):
     """Provides repository metadata and default templates."""
