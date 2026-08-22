@@ -10,7 +10,7 @@ HEADERS = {
     "Accept": "application/vnd.github.v3+json"
 } if TOKEN else {}
 
-PORTFOLIO_DRIVE_URL = "https://drive.google.com/drive/folders/1_9u1Uj3R06-NlyX2eOqO9dMhU8O8-X9O"
+PORTFOLIO_DRIVE_URL = "https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq"
 
 def get_template(repo_name):
     """Provides repository metadata and default templates."""
@@ -117,11 +117,11 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ---
 
-## 📂 Direct Cloud Storage Access (Google Drive)
+## 📂 Direct Cloud Storage Directory (Google Drive)
 
-For direct access to raw model workbooks (.xlsx), presentation decks (.pdf), and full research packages:
+To review raw Excel workbooks, PDF decks, and full financial research files directly:
 
-👉 **[Access Master Google Drive Portfolio Directory]({PORTFOLIO_DRIVE_URL})**
+👉 **[Open Master Google Drive Portfolio Folder]({PORTFOLIO_DRIVE_URL})**
 """
 
 def sync_repository_assets():
