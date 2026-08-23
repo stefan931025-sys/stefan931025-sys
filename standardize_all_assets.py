@@ -10,7 +10,7 @@ HEADERS = {
     "Accept": "application/vnd.github.v3+json"
 } if TOKEN else {}
 
-# Redirect handler URL to force web browser navigation on mobile devices
+# Mobile-safe browser redirect link for Google Drive
 PORTFOLIO_DRIVE_URL = "https://www.google.com/url?q=https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq"
 
 def get_template(repo_name):
@@ -29,27 +29,45 @@ def get_template(repo_name):
 
 def generate_drive_index():
     """Generates the DRIVE_PORTFOLIO_INDEX.md content."""
-    index_content = """# 📂 Master Portfolio Asset Directory (Google Drive Index)
+    index_content = """# 📂 Master Portfolio Asset Directory & Repository Index
 
-This index provides direct reference mapping between portfolio assets, code repositories, and institutional research workbooks stored within the master cloud directory.
-
----
-
-## ⚡ 4. Quantitative & Trading System Assets
-
-### 4.1 GARCH(1,1) + LSTM FX Implied Volatility Model
-* **Asset Class / Field:** Foreign Exchange / Volatility Modeling & Forecasting
-* **Core Objective:** Capture ARCH time-varying volatility dynamics alongside deep learning LSTM architectures for short-term implied volatility forecasting.
-* **Key Deliverables:** `GARCH_LSTM_Volatility_Forecaster.py`, Monte Carlo simulation notebooks, and backtest results.
+This directory maps all production codebases, quantitative trading engines, fundamental research pipelines, and institutional workbooks across the repository ecosystem.
 
 ---
 
-## 📊 5. Discretionary Macro & Fundamental Equity Pitch Assets
+## ⚡ 1. Quantitative Volatility & Systematic Trading Engines
 
-### 5.1 Nasdaq Stock Pitch & Investment Committee Presentation
-* **Asset Class / Field:** Equity Capital Markets / Buy-Side Hedge Fund Research
-* **Core Objective:** Conclusion-oriented investment pitch deck evaluating valuation sensitivities, competitive moats, and financial projections.
-* **Key Deliverables:** Presentation Slide Deck, Dynamic 3-Statement Financial Model Workbooks, and Executive Summary Sheet.
+* **[hybrid-volatility-forecasting](https://github.com/stefan931025-sys/hybrid-volatility-forecasting)** — GARCH(1,1) + LSTM hybrid model for FX implied volatility forecasting.
+* **[Vol-Adjusted-Spread-Trader](https://github.com/stefan931025-sys/Vol-Adjusted-Spread-Trader)** — Dynamic volatility-adjusted spread execution engine.
+* **[Multi-Leg-Statistical-Arbitrage-Terminal](https://github.com/stefan931025-sys/Multi-Leg-Statistical-Arbitrage-Terminal)** — Multi-asset stat-arb execution & cointegration terminal.
+* **[Discretionary-Pairs-Execution-Desk](https://github.com/stefan931025-sys/Discretionary-Pairs-Execution-Desk)** — Discretionary relative value execution desk & pair analytics.
+* **[relative-value-pairs-tool](https://github.com/stefan931025-sys/relative-value-pairs-tool)** — Quantitative mean-reversion & spread analytics engine.
+* **[Fundamental-Pairs-Trading](https://github.com/tshepokotelo95-commits/Fundamental-Pairs-Trading)** — Fundamental & statistical pair trading execution engine.
+* **[Quantitative-Market-Analysis](https://github.com/tshepokotelo95-commits/Quantitative-Market-Analysis)** — Quantitative cross-asset market analytics & time-series research.
+
+---
+
+## 📐 2. Portfolio Optimization & Risk Systems
+
+* **[portfolio-optimization-suite](https://github.com/stefan931025-sys/portfolio-optimization-suite)** — Institutional portfolio construction, risk-parity, and mean-variance optimization framework.
+* **[Portfolio-Research-](https://github.com/tshepokotelo95-commits/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
+
+---
+
+## 📊 3. Fundamental Equity Research & Valuation Pipelines
+
+* **[openai-valuation-report](https://github.com/stefan931025-sys/openai-valuation-report)** — AI-powered equity research report generator and fundamental analyst assistant.
+* **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
+* **[DCF-Valuation-Model](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
+* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-Statement valuation & scenario sensitivity suite.
+* **[discretionary-vol-dashboard](https://github.com/stefan931025-sys/discretionary-vol-dashboard)** — Macro volatility surface & cross-asset execution dashboard.
+
+---
+
+## 🛠️ 4. Operational & Infrastructure Automation
+
+* **[discretionary-outreach-tracker](https://github.com/stefan931025-sys/discretionary-outreach-tracker)** — Recruiter & institutional talent matching automation suite.
+* **[Legal-automation-suite](https://github.com/stefan931025-sys/Legal-automation-suite)** / **[Legal-automation-suite-2](https://github.com/stefan931025-sys/Legal-automation-suite-2)** — Legal documentation & compliance automation tools.
 """
     with open("DRIVE_PORTFOLIO_INDEX.md", "w", encoding="utf-8") as f:
         f.write(index_content)
@@ -57,16 +75,11 @@ This index provides direct reference mapping between portfolio assets, code repo
 
 def generate_readme(repo_name, repo_desc):
     """Generates the main README.md by embedding the index and drive link directly."""
-    tmpl = get_template(repo_name)
-    desc = repo_desc or tmpl["description"]
-
-    # Check if README_template.md exists and use it as base
     if os.path.exists("README_template.md"):
         with open("README_template.md", "r", encoding="utf-8") as f:
             template_content = f.read()
         return template_content
 
-    # Fallback dynamic README generation
     drive_index_content = ""
     if os.path.exists("DRIVE_PORTFOLIO_INDEX.md"):
         with open("DRIVE_PORTFOLIO_INDEX.md", "r", encoding="utf-8") as f:
@@ -129,10 +142,7 @@ def sync_repository_assets():
     """Builds index files and syncs README.md."""
     repo_name = "stefan931025-sys"
     
-    # 1. Generate local index files
     generate_drive_index()
-    
-    # 2. Generate updated README
     readme_content = generate_readme(repo_name, None)
     
     with open("README.md", "w", encoding="utf-8") as f:
