@@ -40,21 +40,39 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ---
 
-## ⚡ 4. Quantitative & Trading System Assets
+## ⚡ 1. Quantitative Volatility & Systematic Trading Engines
 
-* **GARCH(1,1) + LSTM FX Implied Volatility Model**
-  * **Asset Class / Field:** Foreign Exchange / Volatility Modeling & Forecasting
-  * **Core Objective:** Capture ARCH time-varying volatility dynamics alongside deep learning LSTM architectures for short-term implied volatility forecasting.
-  * **Key Deliverables:** `GARCH_LSTM_Volatility_Forecaster.py`, Monte Carlo simulation notebooks, and backtest results.
+* **[hybrid-volatility-forecasting](https://github.com/stefan931025-sys/hybrid-volatility-forecasting)** — GARCH(1,1) + LSTM hybrid model for FX implied volatility forecasting.
+* **[Vol-Adjusted-Spread-Trader](https://github.com/stefan931025-sys/Vol-Adjusted-Spread-Trader)** — Dynamic volatility-adjusted spread execution engine.
+* **[Multi-Leg-Statistical-Arbitrage-Terminal](https://github.com/stefan931025-sys/Multi-Leg-Statistical-Arbitrage-Terminal)** — Multi-asset stat-arb execution & cointegration terminal.
+* **[Discretionary-Pairs-Execution-Desk](https://github.com/stefan931025-sys/Discretionary-Pairs-Execution-Desk)** — Discretionary relative value execution desk & pair analytics.
+* **[relative-value-pairs-tool](https://github.com/stefan931025-sys/relative-value-pairs-tool)** — Quantitative mean-reversion & spread analytics engine.
+* **[Fundamental-Pairs-Trading](https://github.com/tshepokotelo95-commits/Fundamental-Pairs-Trading)** — Fundamental & statistical pair trading execution engine.
+* **[Quantitative-Market-Analysis](https://github.com/tshepokotelo95-commits/Quantitative-Market-Analysis)** — Quantitative cross-asset market analytics & time-series research.
 
 ---
 
-## 📊 5. Discretionary Macro & Fundamental Equity Pitch Assets
+## 📐 2. Portfolio Optimization & Risk Systems
 
-* **Nasdaq Stock Pitch & Investment Committee Presentation**
-  * **Asset Class / Field:** Equity Capital Markets / Buy-Side Hedge Fund Research
-  * **Core Objective:** Conclusion-oriented investment pitch deck evaluating valuation sensitivities, competitive moats, and financial projections.
-  * **Key Deliverables:** Presentation Slide Deck, Dynamic 3-Statement Financial Model Workbooks, and Executive Summary Sheet.
+* **[portfolio-optimization-suite](https://github.com/stefan931025-sys/portfolio-optimization-suite)** — Institutional portfolio construction, risk-parity, and mean-variance optimization framework.
+* **[Portfolio-Research-](https://github.com/tshepokotelo95-commits/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
+
+---
+
+## 📊 3. Fundamental Equity Research & Valuation Pipelines
+
+* **[openai-valuation-report](https://github.com/stefan931025-sys/openai-valuation-report)** — AI-powered equity research report generator and fundamental analyst assistant.
+* **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
+* **[DCF-Valuation-Model](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
+* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-Statement valuation & scenario sensitivity suite.
+* **[discretionary-vol-dashboard](https://github.com/stefan931025-sys/discretionary-vol-dashboard)** — Macro volatility surface & cross-asset execution dashboard.
+
+---
+
+## 🛠️ 4. Operational & Infrastructure Automation
+
+* **[discretionary-outreach-tracker](https://github.com/stefan931025-sys/discretionary-outreach-tracker)** — Recruiter & institutional talent matching automation suite.
+* **[Legal-automation-suite](https://github.com/stefan931025-sys/Legal-automation-suite)** / **[Legal-automation-suite-2](https://github.com/stefan931025-sys/Legal-automation-suite-2)** — Legal documentation & compliance automation tools.
 
 ---
 
