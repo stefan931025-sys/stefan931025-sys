@@ -49,18 +49,28 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 * **[relative-value-pairs-tool](https://github.com/stefan931025-sys/relative-value-pairs-tool)** — Quantitative mean-reversion & spread analytics engine.
 * **[Fundamental-Pairs-Trading](https://github.com/tshepokotelo95-commits/Fundamental-Pairs-Trading)** — Fundamental & statistical pair trading execution engine.
 * **[Quantitative-Market-Analysis](https://github.com/tshepokotelo95-commits/Quantitative-Market-Analysis)** — Quantitative cross-asset market analytics & time-series research.
+* **[order-book-microstructure-engine](https://github.com/stefan931025-sys/order-book-microstructure-engine)** — Limit Order Book (LOB) mechanics, OFI & execution slippage model.
+* **[cross-asset-momentum-carry](https://github.com/stefan931025-sys/cross-asset-momentum-carry)** — Multi-factor cross-asset momentum & carry alpha engine with volatility scaling.
 
 ---
 
-## 📐 2. Portfolio Optimization & Risk Systems
+## 🎯 2. Discretionary Trading & Macro Overlay Engines
+
+* **[discretionary-fx-vol-catalyst-desk](https://github.com/stefan931025-sys/discretionary-fx-vol-catalyst-desk)** — Discretionary macro vol overlay integrating GARCH/LSTM IV predictions with central bank catalyst windows.
+* **[macro-rv-discretionary-terminal](https://github.com/stefan931025-sys/macro-rv-discretionary-terminal)** — Discretionary relative value desk evaluating quantitative stat-arb Z-scores against macro/earnings risk.
+
+---
+
+## 📐 3. Portfolio Optimization & Risk Systems
 
 * **[portfolio-optimization-suite](https://github.com/stefan931025-sys/portfolio-optimization-suite)** — Institutional portfolio construction, risk-parity, and mean-variance optimization framework.
 * **[Portfolio-Research-](https://github.com/tshepokotelo95-commits/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
 
 ---
 
-## 📊 3. Fundamental Equity Research & Valuation Pipelines
+## 📊 4. Fundamental Equity Research & Valuation Pipelines
 
+* **[buy-side-dcf-lbo-engine](https://github.com/stefan931025-sys/buy-side-dcf-lbo-engine)** — Institutional 3-statement DCF valuation engine and LBO sensitivity suite for buy-side research.
 * **[openai-valuation-report](https://github.com/stefan931025-sys/openai-valuation-report)** — AI-powered equity research report generator and fundamental analyst assistant.
 * **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
 * **[DCF-Valuation-Model](https://github.com/tshepokotelo95-commits/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
@@ -69,7 +79,7 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ---
 
-## 🛠️ 4. Operational & Infrastructure Automation
+## 🛠️ 5. Operational & Infrastructure Automation
 
 * **[discretionary-outreach-tracker](https://github.com/stefan931025-sys/discretionary-outreach-tracker)** — Recruiter & institutional talent matching automation suite.
 * **[Legal-automation-suite](https://github.com/stefan931025-sys/Legal-automation-suite)** / **[Legal-automation-suite-2](https://github.com/stefan931025-sys/Legal-automation-suite-2)** — Legal documentation & compliance automation tools.
