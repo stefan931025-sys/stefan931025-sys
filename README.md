@@ -61,6 +61,32 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ## 3. Portfolio Optimization & Risk Systems
 
-* **[portfolio-optimization-suite](https://github.com/stefan931025-sys/portfolio-optimization-suite)** — Institutional portfolio construction, risk-parity, and mean-variance optimization framework.
 * **[Portfolio-Research-](https://github.com/stefan931025-sys/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
 
+---
+
+## 4. Fundamental Equity Research & Valuation Pipelines
+
+* **[Dynamic-M-A-Accretion-Dilution-LBO-Model](https://github.com/stefan931025-sys/Dynamic-M-A-Accretion-Dilution-LBO-Model)** — Buy-side M&A accretion/dilution and LBO capital structure modeling engine.
+* **[buy-side-dcf-lbo-engine](https://github.com/stefan931025-sys/buy-side-dcf-lbo-engine)** — Institutional 3-statement DCF valuation engine and LBO sensitivity suite for buy-side research.
+* **[13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine](https://github.com/stefan931025-sys/13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine)** — 13-week liquidity and cash flow forecasting engine using direct and indirect methods.
+* **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
+* **[DCF-Valuation-Model](https://github.com/stefan931025-sys/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
+* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-statement valuation & scenario sensitivity suite.
+
+---
+
+## Repository Structure
+
+```text
+stefan931025-sys/
+├── .devcontainer/
+├── .github/
+│   └── workflows/
+│       └── auto_update_portfolio.yml # Automated portfolio sync workflow
+├── .gitignore
+├── DRIVE_PORTFOLIO_INDEX             # Master Google Drive index & mapping
+├── README.md                         # Profile portfolio documentation
+├── README_template.md                # Portfolio README template
+├── standardize_all_assets.py         # Asset & documentation standardization script
+└── update_portfolio.py               # Portfolio update & index script
