@@ -40,4 +40,45 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 * **[hybrid-volatility-forecasting](https://github.com/stefan931025-sys/hybrid-volatility-forecasting)** — GARCH(1,1) + LSTM hybrid model for FX implied volatility forecasting.
 * **[Vol-Adjusted-Spread-Trader](https://github.com/stefan931025-sys/Vol-Adjusted-Spread-Trader)** — Dynamic volatility-adjusted spread execution engine.
-* **[Multi-Leg-Statistical-
+* **[Multi-Leg-Statistical-Arbitrage-Terminal](https://github.com/stefan931025-sys/Multi-Leg-Statistical-Arbitrage-Terminal)** — Multi-asset stat-arb execution & cointegration terminal.
+* **[Discretionary-Pairs-Execution-Desk](https://github.com/stefan931025-sys/Discretionary-Pairs-Execution-Desk)** — Discretionary relative value execution desk & pair analytics.
+* **[relative-value-pairs-tool](https://github.com/stefan931025-sys/relative-value-pairs-tool)** — Quantitative mean-reversion & spread analytics engine.
+* **[Fundamental-Pairs-Trading](https://github.com/stefan931025-sys/Fundamental-Pairs-Trading)** — Fundamental & statistical pair trading execution engine.
+* **[Quantitative-Market-Analysis](https://github.com/stefan931025-sys/Quantitative-Market-Analysis)** — Quantitative cross-asset market analytics & time-series research.
+* **[order-book-microstructure-engine-](https://github.com/stefan931025-sys/order-book-microstructure-engine-)** — Limit Order Book (LOB) mechanics, OFI & execution slippage model.
+* **[cross-asset-momentum-carry](https://github.com/stefan931025-sys/cross-asset-momentum-carry)** — Multi-factor cross-asset momentum & carry alpha engine with volatility scaling.
+* **[institutional-execution-gateway](https://github.com/stefan931025-sys/institutional-execution-gateway)** — Institutional order routing, execution controls, and market access framework.
+* **[Multi-Asset-Portfolio-VaR-Stress-Testing-Suite](https://github.com/stefan931025-sys/Multi-Asset-Portfolio-VaR-Stress-Testing-Suite)** — Multi-asset Value-at-Risk (VaR) and macro stress-testing framework.
+* **[discretionary-vol-dashboard](https://github.com/stefan931025-sys/discretionary-vol-dashboard)** — Macro volatility surface & cross-asset execution dashboard.
+
+---
+
+## 2. Discretionary Trading & Macro Overlay Engines
+
+* **[discretionary-fx-vol-catalyst-desk](https://github.com/stefan931025-sys/discretionary-fx-vol-catalyst-desk)** — Discretionary macro vol overlay integrating GARCH/LSTM IV predictions with central bank catalyst windows.
+* **[macro-rv-discretionary-terminal](https://github.com/stefan931025-sys/macro-rv-discretionary-terminal)** — Discretionary relative value desk evaluating quantitative stat-arb Z-scores against macro/earnings risk.
+
+---
+
+## 3. Portfolio & Risk Systems
+
+* **[Portfolio-Research-](https://github.com/stefan931025-sys/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
+
+---
+
+## 4. Fundamental Equity Research & Valuation Pipelines
+
+* **[Dynamic-M-A-Accretion-Dilution-LBO-Model](https://github.com/stefan931025-sys/Dynamic-M-A-Accretion-Dilution-LBO-Model)** — Buy-side M&A accretion/dilution and LBO capital structure modeling engine.
+* **[buy-side-dcf-lbo-engine](https://github.com/stefan931025-sys/buy-side-dcf-lbo-engine)** — Institutional 3-statement DCF valuation engine and LBO sensitivity suite for buy-side research.
+* **[13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine](https://github.com/stefan931025-sys/13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine)** — 13-week liquidity and cash flow forecasting engine using direct and indirect methods.
+* **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
+* **[DCF-Valuation-Model](https://github.com/stefan931025-sys/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
+* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-Statement valuation & scenario sensitivity suite.
+
+---
+
+## Direct Cloud Storage Directory (Google Drive)
+
+To review raw Excel workbooks, PDF decks, and full financial research files directly:
+
+**[Open Master Google Drive Portfolio Folder](https://drive.google.com/drive/folders/1SZH3tIW6aDTqwsx7QEhWSjD546H7q5TD)**
