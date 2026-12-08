@@ -1,16 +1,17 @@
 # Tshepo Stefan Kotelo | Quantitative & Discretionary Macro Portfolio
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
-![License MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Autonomous Portfolio Sync](https://github.com/stefan931025-sys/stefan931025-sys/actions/workflows/auto_update_portfolio.yml/badge.svg)](https://github.com/stefan931025-sys/stefan931025-sys/actions)
+[![Python Version](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**Buy-Side Trading & Financial Analytics | CFA Level 1 Candidate | FMVA Candidate**  
-Specializing in quantitative volatility forecasting, automated macro execution engines, and fundamental equity & credit research.
+**Buy-Side Trading & Financial Analytics | CFA Level 1 Candidate | FMVA Candidate**
+*Specializing in quantitative volatility forecasting, automated macro execution engines, and fundamental equity & credit research.*
 
 ---
 
 ## Executive Summary & Technical Architecture
 
-This portfolio showcases an end-to-end suite of quantitative trading systems, discretionary macro execution tools, and institutional equity research. The work bridges data science (Python, GARCH, LSTM, PyTorch) with discretionary macro trading and buy-side financial modeling.
+This portfolio showcases an end-to-end suite of quantitative trading systems, discretionary macro execution tools, and institutional equity research. The work bridges **data science (Python, GARCH, LSTM, PyTorch)** with **discretionary macro trading** and **buy-side financial modeling**.
 
 ---
 
@@ -25,13 +26,13 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ## Verified Institutional Credentials & Leadership Certifications
 
-* **McKinsey & Company** — *McKinsey Forward Program Graduate (July 2025) [Verified]*
-* **Goldman Sachs** — *Risk Management Track Simulation [Verified]*
-* **Goldman Sachs** — *Operations Job Simulation [Verified]*
-* **Citi** — *Markets Sales & Trading Job Simulation [Verified]*
-* **Citi** — *Investment Banking Job Simulation [Verified]*
-* **Fidelity International** — *Investment Management Job Simulation [Verified]*
-* **Standard Chartered** — *Credit Analyst Job Simulation [Verified]*
+* **McKinsey & Company** — *McKinsey Forward Program Graduate (July 2025)* [Verified]
+* **Goldman Sachs** — *Risk Management Track Simulation* [Verified]
+* **Goldman Sachs** — *Operations Job Simulation* [Verified]
+* **Citi** — *Markets Sales & Trading Job Simulation* [Verified]
+* **Citi** — *Investment Banking Job Simulation* [Verified]
+* **Fidelity International** — *Investment Management Job Simulation* [Verified]
+* **Standard Chartered** — *Credit Analyst Job Simulation* [Verified]
 
 ---
 
@@ -59,9 +60,8 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 
 ---
 
-## 3. Portfolio Optimization & Risk Systems
+## 3. Portfolio & Risk Systems
 
-* **[portfolio-optimization-suite](https://github.com/stefan931025-sys/portfolio-optimization-suite)** — Institutional portfolio construction, risk-parity, and mean-variance optimization framework.
 * **[Portfolio-Research-](https://github.com/stefan931025-sys/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
 
 ---
@@ -73,21 +73,12 @@ This portfolio showcases an end-to-end suite of quantitative trading systems, di
 * **[13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine](https://github.com/stefan931025-sys/13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine)** — 13-week liquidity and cash flow forecasting engine using direct and indirect methods.
 * **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
 * **[DCF-Valuation-Model](https://github.com/stefan931025-sys/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
-* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-statement valuation & scenario sensitivity suite.
+* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-Statement valuation & scenario sensitivity suite.
 
 ---
 
-## Repository Structure
+## Direct Cloud Storage Directory (Google Drive)
 
-```text
-stefan931025-sys/
-├── .devcontainer/
-├── .github/
-│   └── workflows/
-│       └── auto_update_portfolio.yml # Automated portfolio sync workflow
-├── .gitignore
-├── DRIVE_PORTFOLIO_INDEX             # Master Google Drive index & mapping
-├── README.md                         # Profile portfolio documentation
-├── README_template.md                # Portfolio README template
-├── standardize_all_assets.py         # Asset & documentation standardization script
-└── update_portfolio.py               # Portfolio update & index script
+To review raw Excel workbooks, PDF decks, and full financial research files directly:
+
+**[Open Master Google Drive Portfolio Folder](https://drive.google.com/drive/folders/1zN_UiqihbzRAn8ZgxyZ7L94ZBlTszUsq/drive/folders/1SZH3tIW6aDTqwsx7QEhWSjD546H7q5TD)**
