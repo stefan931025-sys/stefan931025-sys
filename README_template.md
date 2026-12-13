@@ -1,84 +1,56 @@
-# Tshepo Stefan Kotelo | Quantitative & Discretionary Macro Portfolio
+# Tshepo Stefan Kotelo | Fundamental, Relative-Value & Risk-Disciplined Research Portfolio
 
-[![Autonomous Portfolio Sync](https://github.com/stefan931025-sys/stefan931025-sys/actions/workflows/auto_update_portfolio.yml/badge.svg)](https://github.com/stefan931025-sys/stefan931025-sys/actions)
-[![Python Version](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-**Buy-Side Trading & Financial Analytics | CFA Level 1 Candidate | FMVA Candidate**
-*Specializing in quantitative volatility forecasting, automated macro execution engines, and fundamental equity & credit research.*
+**Buy-Side Research & Valuation | CFA Level I Candidate | FMVA Candidate**  
+Fundamental equity valuation, relative-value spread research, and volatility-regime risk modeling.
 
 ---
 
-## Executive Summary & Technical Architecture
+## Executive Summary
 
-This portfolio showcases an end-to-end suite of quantitative trading systems, discretionary macro execution tools, and institutional equity research. The work bridges **data science (Python, GARCH, LSTM, PyTorch)** with **discretionary macro trading** and **buy-side financial modeling**.
-
----
-
-## Higher Education & Professional Candidacies
-
-* **Bachelor of Business Administration (BBA)** — *University of South Africa (UNISA)* (Specialization: Business Management)
-* **Higher National Diploma (HND) in Business** — *Bloomsbury Institute London* (formerly London School of Business & Management)
-* **CFA Level 1 Candidate** — *CFA Institute*
-* **FMVA Candidate** — *Corporate Finance Institute (CFI)*
+This portfolio showcases applied financial research frameworks, volatility-regime risk models, and fundamental valuation pipelines built in Python (`NumPy`, `pandas`, statistical/time-series and valuation modules). Every core model pairs fundamental or statistical thesis generation with explicit drawdown, Value-at-Risk, and capital-risk guardrails.
 
 ---
 
-## Verified Institutional Credentials & Leadership Certifications
+### Core Featured Projects (CV-Linked & Pinned)
 
-* **McKinsey & Company** — *McKinsey Forward Program Graduate (July 2025)* [Verified]
-* **Goldman Sachs** — *Risk Management Track Simulation* [Verified]
-* **Goldman Sachs** — *Operations Job Simulation* [Verified]
-* **Citi** — *Markets Sales & Trading Job Simulation* [Verified]
-* **Citi** — *Investment Banking Job Simulation* [Verified]
-* **Fidelity International** — *Investment Management Job Simulation* [Verified]
-* **Standard Chartered** — *Credit Analyst Job Simulation* [Verified]
-
----
-
-## 1. Quantitative Volatility & Systematic Trading Engines
-
-* **[hybrid-volatility-forecasting](https://github.com/stefan931025-sys/hybrid-volatility-forecasting)** — GARCH(1,1) + LSTM hybrid model for FX implied volatility forecasting.
-* **[Vol-Adjusted-Spread-Trader](https://github.com/stefan931025-sys/Vol-Adjusted-Spread-Trader)** — Dynamic volatility-adjusted spread execution engine.
-* **[Multi-Leg-Statistical-Arbitrage-Terminal](https://github.com/stefan931025-sys/Multi-Leg-Statistical-Arbitrage-Terminal)** — Multi-asset stat-arb execution & cointegration terminal.
-* **[Discretionary-Pairs-Execution-Desk](https://github.com/stefan931025-sys/Discretionary-Pairs-Execution-Desk)** — Discretionary relative value execution desk & pair analytics.
-* **[relative-value-pairs-tool](https://github.com/stefan931025-sys/relative-value-pairs-tool)** — Quantitative mean-reversion & spread analytics engine.
-* **[Fundamental-Pairs-Trading](https://github.com/stefan931025-sys/Fundamental-Pairs-Trading)** — Fundamental & statistical pair trading execution engine.
-* **[Quantitative-Market-Analysis](https://github.com/stefan931025-sys/Quantitative-Market-Analysis)** — Quantitative cross-asset market analytics & time-series research.
-* **[order-book-microstructure-engine-](https://github.com/stefan931025-sys/order-book-microstructure-engine-)** — Limit Order Book (LOB) mechanics, OFI & execution slippage model.
-* **[cross-asset-momentum-carry](https://github.com/stefan931025-sys/cross-asset-momentum-carry)** — Multi-factor cross-asset momentum & carry alpha engine with volatility scaling.
-* **[institutional-execution-gateway](https://github.com/stefan931025-sys/institutional-execution-gateway)** — Institutional order routing, execution controls, and market access framework.
-* **[Multi-Asset-Portfolio-VaR-Stress-Testing-Suite](https://github.com/stefan931025-sys/Multi-Asset-Portfolio-VaR-Stress-Testing-Suite)** — Multi-asset Value-at-Risk (VaR) and macro stress-testing framework.
-* **[discretionary-vol-dashboard](https://github.com/stefan931025-sys/discretionary-vol-dashboard)** — Macro volatility surface & cross-asset execution dashboard.
+| Project | Focus & Methodology | Key Risk / Valuation Output | Collateral |
+| :--- | :--- | :--- | :--- |
+| [`Portfolio-Research-`](https://github.com/stefan931025-sys/Portfolio-Research-) | Fundamental multi-sector equity research theses (NDAQ, PLTR, NVDA, GM), M&A/event stress models, and GARCH/sequence volatility-regime risk analytics | Cash-flow durability checks, M&A/outage stress scenarios, and regime drawdown diagnostics | Research & Models |
+| [`buy-side-dcf-lbo-engine`](https://github.com/stefan931025-sys/buy-side-dcf-lbo-engine) | 3-statement DCF valuation, dynamic WACC estimation, LBO debt waterfall, and sponsor return modeling in Python | Intrinsic value sensitivity, debt-paydown profiles, and IRR / MoIC scenario grids | Valuation Engine |
+| [`DCF-Valuation-Model-Pipeline-`](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-) | Linked 3-statement cash flow projections, CAPM/WACC discounting, and Monte Carlo scenario simulation (`core/dcf_engine.py`) | Multi-draw intrinsic value distributions across growth, margin, and discount-rate assumptions | Simulation Pipeline |
+| [`Fundamental-Pairs-Trading`](https://github.com/stefan931025-sys/Fundamental-Pairs-Trading) | Fundamental business/macro co-driver screening paired with Engle-Granger cointegration, ADF stationarity tests, and z-score spread analytics | OLS hedge ratios, stationarity diagnostics, and standardized z-score dislocation signals | Research Framework |
+| [`Discretionary-Pairs-Execution-Desk`](https://github.com/stefan931025-sys/Discretionary-Pairs-Execution-Desk) | Relative-value pairs spread tracking, hedge-ratio monitoring, and multi-leg risk sizing (`core/dashboard.py`) | Z-score spread dislocations, balanced leg sizing, and gross/net exposure guardrails | Analytics & Risk |
+| [`hybrid-volatility-forecasting`](https://github.com/stefan931025-sys/hybrid-volatility-forecasting) | Rolling GARCH(1,1) and sequence volatility-regime modeling with look-ahead bias controls and parametric VaR / Kupiec POF backtesting | Out-of-sample conditional variance forecasts, parametric VaR thresholds, and tail-exception diagnostics | Risk & Backtest |
 
 ---
 
-## 2. Discretionary Trading & Macro Overlay Engines
+## Education & Professional Candidacies
 
-* **[discretionary-fx-vol-catalyst-desk](https://github.com/stefan931025-sys/discretionary-fx-vol-catalyst-desk)** — Discretionary macro vol overlay integrating GARCH/LSTM IV predictions with central bank catalyst windows.
-* **[macro-rv-discretionary-terminal](https://github.com/stefan931025-sys/macro-rv-discretionary-terminal)** — Discretionary relative value desk evaluating quantitative stat-arb Z-scores against macro/earnings risk.
-
----
-
-## 3. Portfolio & Risk Systems
-
-* **[Portfolio-Research-](https://github.com/stefan931025-sys/Portfolio-Research-)** — Systematic asset allocation and risk factor research repository.
+* **Bachelor of Business Administration (BBA), Business Management** — University of South Africa (UNISA) | 63.2% Average
+* **Higher National Diploma (HND), Business Administration** — Bloomsbury Institute London (formerly London School of Business & Management) | 66% Average
+* **CFA Level I Candidate** — CFA Institute
+* **FMVA Candidate** — Corporate Finance Institute (CFI)
 
 ---
 
-## 4. Fundamental Equity Research & Valuation Pipelines
+## Institutional Virtual Experience & Leadership Programs
 
-* **[Dynamic-M-A-Accretion-Dilution-LBO-Model](https://github.com/stefan931025-sys/Dynamic-M-A-Accretion-Dilution-LBO-Model)** — Buy-side M&A accretion/dilution and LBO capital structure modeling engine.
-* **[buy-side-dcf-lbo-engine](https://github.com/stefan931025-sys/buy-side-dcf-lbo-engine)** — Institutional 3-statement DCF valuation engine and LBO sensitivity suite for buy-side research.
-* **[13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine](https://github.com/stefan931025-sys/13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine)** — 13-week liquidity and cash flow forecasting engine using direct and indirect methods.
-* **[DCF-Valuation-Model-Pipeline-](https://github.com/stefan931025-sys/DCF-Valuation-Model-Pipeline-)** — Dynamic automated Discounted Cash Flow (DCF) modeling pipeline.
-* **[DCF-Valuation-Model](https://github.com/stefan931025-sys/DCF-Valuation-Model)** — Institutional 3-statement DCF valuation workbook engine.
-* **[discretionary-valuation-engine](https://github.com/stefan931025-sys/discretionary-valuation-engine)** — 3-Statement valuation & scenario sensitivity suite.
+* **McKinsey & Company** — McKinsey Forward Program Graduate (Completed July 2025)
+* **Citi** — Investment Banking Virtual Experience; Markets Sales & Trading Virtual Experience (Forage)
+* **Fidelity International** — Investment Management Virtual Experience (Forage)
+* **Goldman Sachs** — Risk Virtual Experience; Operations Virtual Experience (Forage)
+* **Standard Chartered** — Credit Analyst Virtual Experience (Forage)
 
 ---
 
-## Direct Cloud Storage Directory (Google Drive)
+## Additional Research & Valuation Repositories
 
-To review raw Excel workbooks, PDF decks, and full financial research files directly:
+* **Relative-Value & Macro Research Tooling:** `macro-rv-discretionary-terminal`, `Discretionary-Pairs-Execution-Desk`, `Fundamental-Pairs-Trading`, `discretionary-vol-dashboard`
+* **Portfolio & Cross-Asset Risk:** `Portfolio-Research-`, `cross-asset-momentum-carry`, `Multi-Asset-Portfolio-VaR-Stress-Testing-Suite`
+* **Corporate Finance & Liquidity Modeling:** `discretionary-valuation-engine`, `buy-side-dcf-lbo-engine`, `13-Week-Cash-Flow-Direct-Indirect-Forecasting-Engine`
 
-**[Open Master Google Drive Portfolio Folder](https://drive.google.com/drive/folders/1SZH3tIW6aDTqwsx7QEhWSjD546H7q5TD)**
+---
+
+## Technical & Governance Standards
+
+* Automated `pytest` test suites wired through GitHub Actions CI, static AST repository auditing (`repo_auditor.py`), and documented mathematical specifications across core repositories.
